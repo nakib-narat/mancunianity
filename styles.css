@@ -131,3 +131,6 @@ a:focus-visible,button:focus-visible,audio:focus-visible{outline:3px solid #8755
 .event-urgent-notice p{margin:.5rem 0}
 .event-urgent-notice a{text-decoration:underline;text-underline-offset:.15em}
 .session-status-badge{display:block;margin-top:4px;font-size:.82rem;font-weight:700}
+.radio-feature{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:28px;align-items:center;margin-top:28px}
+.radio-feature img{width:100%;border-radius:14px;box-shadow:var(--shadow)}
+@media (max-width:700px){.radio-feature{grid-template-columns:1fr}}
