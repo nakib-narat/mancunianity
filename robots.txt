@@ -1,6 +1,5 @@
 User-agent: *
 Allow: /
-Disallow: /about/
 Disallow: /accessibility/
 Disallow: /contact/
 Disallow: /privacy/
