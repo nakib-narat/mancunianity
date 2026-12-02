@@ -74,6 +74,10 @@
 .press-page .pk-cast{display:grid;gap:16px;margin-top:16px}
 .press-page .pk-person{display:flex;flex-direction:column;min-width:0;padding:18px;border:1px solid var(--line,#cbdcd7);border-radius:12px;background:#fff}
 .press-page .pk-person h3{margin-bottom:2px}
+.press-page .pk-person-head{display:flex;align-items:flex-start;gap:14px;margin-bottom:10px}
+.press-page .pk-person-head img{flex:none;width:96px;height:128px;border-radius:8px;object-fit:cover;background:var(--mist,#e8f3f0)}
+.press-page .pk-person-head>div{min-width:0}
+.press-page .pk-person-head .pk-role{margin-bottom:0}
 .press-page .pk-role{margin-bottom:10px;color:#48635f;font-weight:700}
 .press-page .pk-person blockquote{margin-top:4px;padding-left:14px;border-left:4px solid var(--gold,#facb47);font-size:1.05rem;font-weight:600;line-height:1.45}
 .press-page .pk-person blockquote p{margin:0}
@@ -149,6 +153,9 @@
   .press-page .pk-person blockquote{margin-top:2pt;padding-left:6pt;border-left-width:2pt;font-size:9pt;font-weight:400;font-style:italic}
   .press-page .pk-person figcaption{margin-top:1pt;padding-left:8pt;color:#000;font-size:8pt}
   .press-page .pk-role{margin-bottom:2pt;color:#000}
+  .press-page .pk-person-head{gap:6pt;margin-bottom:2pt}
+  .press-page .pk-person-head img{width:14mm;height:18.7mm;border-radius:0}
+  .press-page .pk-person-head .pk-role{margin-bottom:0}
   .press-page .pk-credits{max-width:none;margin-top:5pt}
   .press-page .pk-facts{gap:3pt;margin-top:5pt}
   .press-page .pk-facts dt{margin:0}
