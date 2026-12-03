@@ -27,7 +27,7 @@
 <link href="/assets/icons/favicon.ico" rel="icon" sizes="any">
 <link href="/assets/icons/apple-touch-icon.png" rel="apple-touch-icon">
 <link rel="stylesheet" href="/styles.css?v=20261130">
-<link rel="stylesheet" href="/press/press.css?v=20261202b">
+<link rel="stylesheet" href="/press/press.css?v=20261202c">
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
@@ -74,20 +74,6 @@
 </section>
 
 <div class="wrap pk-av">
-<section class="pk-card pk-media" aria-labelledby="pk-audio-h">
-<h2 id="pk-audio-h">Broadcast Audio Preview</h2>
-<p>Jules Gibb’s voice enters about five seconds in, alongside Tippett Medal-winning audio artist Dr Simon Knighton’s binaural soundscape. Cleared for broadcast clip use.</p>
-<audio controls preload="metadata" aria-labelledby="pk-audio-h">
-<source src="/assets/press/mancunianity-audio-preview.mp3" type="audio/mpeg">
-<p>Your browser cannot play this audio. <a href="/assets/press/mancunianity-audio-preview.mp3">Download the MP3</a>.</p>
-</audio>
-<div class="pk-tools">
-<a class="pk-btn" href="/assets/press/mancunianity-audio-preview.mp3" download>Download MP3</a>
-</div>
-</section>
-<!-- ALL FM MIXCLOUD LINE (optional, sits under the audio card). Delete this line and the last line of this comment to go live. To point journalists to the right moment, add a sentence such as: Interview starts at 04:15.
-<p class="pk-note">Hear Jules Gibb talk about the project on ALL FM: <a href="https://www.mixcloud.com/mike-bath/24th-november-2026-programme-interview-jules-gibb-about-the-mancunianity-flows-project/" target="_blank" rel="noopener noreferrer">Listen on Mixcloud<span class="sr-only"> (opens in a new tab)</span></a></p>
--->
 <!-- VIDEO PREVIEW. Upload /assets/press/jules-irwell-preview.mp4 and /assets/press/jules-irwell-poster.jpg, then delete this line and the last line of this comment to go live. If the clip contains speech, also add a WebVTT captions track inside the video element.
 <section class="pk-card pk-media" aria-labelledby="pk-video-h">
 <h2 id="pk-video-h">Short Riverside Video Clip</h2>
@@ -293,7 +279,21 @@
 </article>
 
 </div>
-<p class="pk-credits">Original binaural soundscape by Tippett Medal-winning audio artist Dr Simon Knighton. Workshop and masterclass input from Royal Exchange Theatre Elders director Andy Barry. Created and directed by Nakib Narat.</p>
+<p class="pk-credits pk-credits-audio" id="pk-soundscape-credit">Original binaural soundscape by Tippett Medal-winning audio artist Dr Simon Knighton.</p>
+<div class="pk-soundscape">
+<audio controls preload="metadata" aria-labelledby="pk-soundscape-credit">
+<source src="/assets/press/mancunianity-audio-preview.mp3" type="audio/mpeg">
+<p>Your browser cannot play this audio. <a href="/assets/press/mancunianity-audio-preview.mp3">Download the MP3</a>.</p>
+</audio>
+<p class="pk-note">Jules Gibb’s voice enters about five seconds in. Cleared for broadcast clip use.</p>
+<div class="pk-tools">
+<a class="pk-btn" href="/assets/press/mancunianity-audio-preview.mp3" download>Download MP3</a>
+</div>
+<!-- ALL FM MIXCLOUD LINE (optional, sits under the audio player). Delete this line and the last line of this comment to go live. To point journalists to the right moment, add a sentence such as: Interview starts at 04:15.
+<p class="pk-note">Hear Jules Gibb talk about the project on ALL FM: <a href="https://www.mixcloud.com/mike-bath/24th-november-2026-programme-interview-jules-gibb-about-the-mancunianity-flows-project/" target="_blank" rel="noopener noreferrer">Listen on Mixcloud<span class="sr-only"> (opens in a new tab)</span></a></p>
+-->
+</div>
+<p class="pk-credits">Workshop and masterclass input from Royal Exchange Theatre Elders director Andy Barry. Created and directed by Nakib Narat.</p>
 </div>
 </section>
 

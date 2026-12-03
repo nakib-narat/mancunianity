@@ -84,6 +84,9 @@
 .press-page .pk-person figcaption{margin-top:8px;padding-left:18px;color:#48635f;font-size:.9rem}
 .press-page .pk-person .pk-tools{margin-top:auto;padding-top:12px}
 .press-page .pk-credits{max-width:70ch;margin-top:18px}
+.press-page .pk-credits-audio{margin-bottom:8px}
+.press-page .pk-soundscape{max-width:70ch}
+.press-page .pk-soundscape audio{display:block;width:100%;margin:0}
 
 /* Facts and event info */
 .press-page .pk-facts{display:grid;gap:12px;margin-top:16px}
@@ -134,7 +137,7 @@
   .press-page .pk-contact-actions{display:flex;flex-wrap:wrap;gap:2pt 14pt}
   .press-page .pk-btn,.press-page .pk-btn-primary{display:inline;min-height:0;padding:0;border:0;border-radius:0;background:none;color:#000;font-weight:400}
   .press-page .pk-contact-actions .pk-btn{width:auto;font-weight:700}
-  .press-page .pk-media,.press-page audio,.press-page video,.press-page .pk-copied,.press-page [data-copy],.press-page .pk-photo-portrait .pk-tools .pk-copied{display:none!important}
+  .press-page .pk-media,.press-page .pk-soundscape,.press-page audio,.press-page video,.press-page .pk-copied,.press-page [data-copy],.press-page .pk-photo-portrait .pk-tools .pk-copied{display:none!important}
   .press-page .pk-cards,.press-page .pk-cast,.press-page .pk-photos{gap:5pt 8pt;margin-top:5pt}
   .press-page .pk-cards{grid-template-columns:repeat(2,minmax(0,1fr))}
   .press-page .pk-cast{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -157,6 +160,7 @@
   .press-page .pk-person-head img{width:14mm;height:18.7mm;border-radius:0}
   .press-page .pk-person-head .pk-role{margin-bottom:0}
   .press-page .pk-credits{max-width:none;margin-top:5pt}
+  .press-page .pk-credits-audio{margin-bottom:0}
   .press-page .pk-facts{gap:3pt;margin-top:5pt}
   .press-page .pk-facts dt{margin:0}
   .press-page .pk-info{margin-top:5pt}
