@@ -3,8 +3,10 @@
 .profilelead{display:grid;grid-template-columns:300px 1fr;gap:40px;align-items:start}
 .portrait,.profilelead img{width:100%;max-width:300px;aspect-ratio:3/4;height:auto;object-fit:cover;object-position:center top;border-radius:14px;box-shadow:var(--shadow)}
 .profile{display:grid;grid-template-columns:300px 1fr;gap:40px;align-items:start;margin-bottom:40px}
-.profile img,.grid2 .card>img{width:100%;max-width:300px;aspect-ratio:3/4;object-fit:cover;object-position:center top;border-radius:14px;box-shadow:var(--shadow);margin-bottom:16px}
-.grid2 .card>img.profile-card-image{aspect-ratio:auto;object-fit:contain}
+.profile img,.grid2 .card>img{width:100%;max-width:300px;aspect-ratio:3/4;height:auto;object-fit:cover;object-position:center top;border-radius:14px;box-shadow:var(--shadow);margin-bottom:16px}
+.team-bios{display:grid;grid-template-columns:1fr;gap:20px}
+.team-bios .card>img{width:100%;max-width:300px;aspect-ratio:3/4;height:auto;object-fit:cover;object-position:center top;border-radius:14px;box-shadow:var(--shadow);margin-bottom:16px}
+.team-bios .card>img.workshop-photo{display:block;width:100%;max-width:840px;height:auto;aspect-ratio:4800/3584;object-fit:contain;object-position:center}
 .grid3{align-items:start;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;margin:24px 0}
 .grid3 .card{transition:transform .2s ease,box-shadow .2s ease}
 .grid3 .card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
